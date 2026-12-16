@@ -1,0 +1,8 @@
+QC-Lean v0.63.0 — 折叠—资源双轴理论与 ATM 类分离机检版（127 活动模块 + 9 归档模块）
+
+Toolchain: leanprover/lean4:v4.32.2
+Dependencies: Mathlib v4.32.2（全项目统一）
+Build: 离线验证以 LEAN_PATH 复用已编译 Mathlib；127 个活动 QC/*.lean 模块（含审计入口 Main.lean）+ 入口 QC.lean 全部编译通过；9 个历史模块在本地 archive/（不参与构建；GitHub 快照不发布 archive/）
+Audit: 公理仅 propext / Classical.choice / Quot.sound；无 sorry、无自造公理（Main.lean 审计 899 条声明：88 条零公理，0 条 sorryAx）
+Lean 整理（2026-12-16）: 9 个历史模块移入本地 archive/；137 个 Lean 文件版权头统一为 mp 风格（Authors: Bojin Zheng, Jingwen Zheng；Apache-2.0）；QC.lean/Main.lean 导入与审计同步
+Theory: 中文会议短文 Axis.C.0.1（19 页，双轴理论）+ ClassSep.C.0.1（19 页，ATM/CBTM 类分离与忠实 BQP）；在线材料 Axis.SI.C.0.1（7 页）+ ClassSep.SI.C.0.1（8 页）；完整技术报告 QC.C.1.57（84 页，归档）；spec v20
