@@ -1,0 +1,16 @@
+.lake/
+build.log
+*.olean
+*.ilean
+*.c
+*.trace
+
+# LaTeX 中间产物（论文文件将来若入仓时使用）
+*.aux
+*.out
+*.synctex.gz
+*.fdb_latexmk
+*.log
+
+# 本地归档目录（历史模块与旧 STATUS；不发布到 GitHub 快照）
+archive/
